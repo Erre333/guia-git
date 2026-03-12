@@ -1,0 +1,10 @@
+site_name: Guía de Git y GitHub
+
+theme:
+  name: material
+
+nav:
+  - Inicio: index.md
+  - Introducción a Git: que-es-git.md
+  - Comandos básicos: comandos-basicos.md
+  - GitHub: github.md
